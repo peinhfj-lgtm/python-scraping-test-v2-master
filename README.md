@@ -1,3 +1,23 @@
+# python-scraping-test-v2-master
+
+> ⚠️ 本仓库为笔试题答题记录，答案仅供参考。
+
+---
+
+## 关于这个项目
+
+这是尼尔森IQ（NielsenIQ）给我出的一道笔试题，用来测试我的逆向能力。我足足花了30分钟认真做完，他们也很认可答题结果，但之后就一直找各种理由推迟推进，到最后连一个技术负责人来跟我沟通都没有，就这么不了了之了。
+
+大家的时间是宝贵的。答案放这里仅供参考，愿正常人都能遇到正常人，而不是被那些整天闲着没事干的人白白消磨时间。
+
+---
+
+## About This Project
+
+This was a written test given to me by NielsenIQ to assess my reverse engineering skills. I spent a full 30 minutes working through it carefully, and they acknowledged the results were good — but after that, they kept putting off moving forward with one excuse after another. In the end, not a single technical lead ever even spoke with me, and the whole thing just fizzled out.
+
+Everyone's time is valuable. The answers are here for reference only. May normal people meet normal people — instead of having their time wasted by those who have nothing better to do.
+
 # Test scraping python
 ## Before starting
  * Fork the project in your Gitlab namespace
